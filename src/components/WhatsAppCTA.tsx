@@ -68,8 +68,8 @@ export function StickyWhatsAppBar() {
         <div className="min-w-0 leading-tight">
           {/* Mobile: 3 crisp stacked lines matching exact required wording */}
           <div className="sm:hidden flex flex-col gap-0.5">
-            <p className="font-display font-extrabold text-[11.5px] min-[390px]:text-[12.5px] text-[#EFBD59] tracking-[0.03em] leading-none">
-              29 DECEMBER
+            <p className="font-display font-extrabold text-[11px] min-[390px]:text-[12px] text-[#EFBD59] tracking-[0.015em] leading-none whitespace-nowrap">
+              {CAMPAIGN.date}
             </p>
             <p className="font-display font-semibold text-[10px] min-[390px]:text-[11px] text-[#FDF6EA] tabular-nums leading-tight">
               8:00 PM – 11:00 PM

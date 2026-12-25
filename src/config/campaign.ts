@@ -8,9 +8,10 @@ export const CAMPAIGN = {
   heroSupporting: 'No prior niche clarity or large following needed.',
   mentor: 'RAHUL DONGRE',
   mentorCredentials: 'Life Coach | TEDx Speaker | 50,000+ People Impacted',
-  date: '29 DECEMBER 2026',
+  date: '29th Dec 2026, Tue',
   time: '8:00 PM – 11:00 PM IST',
   duration: '3-HOUR SESSION',
+  language: 'Hinglish (Hindi + English)',
   ctaLabel: 'JOIN THE WHATSAPP GROUP',
   ctaNote: 'Exclusively conducted for my community.',
 } as const;
@@ -170,7 +171,7 @@ export const FAQ_ITEMS = [
   {
     question: 'What is the date, time, and duration of this session?',
     answer:
-      'The live session will be held on 29 December 2026, from 8:00 PM – 11:00 PM IST. It is a 3-HOUR SESSION conducted live online.',
+      'The live session will be held on 29th Dec 2026, Tue, from 8:00 PM – 11:00 PM IST. It is a 3-HOUR SESSION conducted live online in Hinglish (Hindi + English).',
   },
   {
     question: 'Who is this session designed for?',

@@ -90,7 +90,7 @@ export default function App() {
                 <Calendar className="w-4 h-4 stroke-[2.5]" aria-hidden="true" />
               </span>
               <span className="font-display font-bold text-xs sm:text-sm text-[#FDF6EA] leading-tight tabular-nums">
-                29 Dec &rsquo;26, Tue
+                {CAMPAIGN.date}
               </span>
             </div>
 
@@ -108,7 +108,7 @@ export default function App() {
                 <Globe className="w-4 h-4 stroke-[2.5]" aria-hidden="true" />
               </span>
               <span className="font-display font-bold text-xs sm:text-sm text-[#FDF6EA] leading-tight">
-                English (Language)
+                {CAMPAIGN.language}
               </span>
             </div>
           </div>
